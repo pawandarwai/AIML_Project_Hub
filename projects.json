@@ -38,18 +38,18 @@
     "status": "In Progress",
     "progress": 45,
     "leader": "Eshan Shrivastava",
-    "mentor": "Dr. Priyanka Bhatele",
     "members": [
       "Anjali Hada",
       "Diksha Gaur",
       "Chanchal Garhwal"
     ],
-    "guide": "",
+    "mentor": "Dr. Priyanka Bhatele",
+    "repo": "#",
+    "liveLink": "#",
     "ppt1_done": true,
     "ppt2_done": true,
     "ppt3_done": false,
-    "repo": "#",
-    "liveLink": "#"
+    "guide": ""
   },
   {
     "id": "P-03",
@@ -125,18 +125,18 @@
     "status": "In Progress",
     "progress": 10,
     "leader": "Vishal Fulbandhe",
+    "mentor": "Dr. Vandana Rai",
     "members": [
       "Sarvesh Verma",
       "Vishal Kadwe",
       "Bhanu Pratap"
     ],
-    "mentor": "Dr. Vandana Rai",
-    "repo": "#",
-    "liveLink": "#",
+    "guide": "",
     "ppt1_done": true,
-    "ppt2_done": false,
+    "ppt2_done": true,
     "ppt3_done": false,
-    "guide": ""
+    "repo": "#",
+    "liveLink": "#"
   },
   {
     "id": "P-06",
@@ -205,18 +205,18 @@
     "status": "In Progress",
     "progress": 10,
     "leader": "Shivani Singh",
+    "mentor": "Ms. Mayuri Soni",
     "members": [
       "Suhani Mewada",
       "Aastha Singh",
       "Akanksha Singh"
     ],
-    "mentor": "Ms. Mayuri Soni",
-    "repo": "#",
-    "liveLink": "#",
+    "guide": "",
     "ppt1_done": true,
-    "ppt2_done": false,
+    "ppt2_done": true,
     "ppt3_done": false,
-    "guide": ""
+    "repo": "#",
+    "liveLink": "#"
   },
   {
     "id": "P-09",
